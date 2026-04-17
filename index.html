@@ -1,0 +1,1751 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Samir — Graphic Designer | UI/UX Designer</title>
+    <meta name="description" content="Mohamed Samir — Experienced Graphic & UI/UX Designer based in Alexandria, Egypt. Brand Identity, Social Media, UI/UX, and Creative Design Solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Noise Texture Overlay -->
+    <div class="noise-overlay"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-text">
+                <span>M</span><span>O</span><span>H</span><span>A</span><span>M</span><span>E</span><span>D</span>
+            </div>
+            <div class="preloader-line">
+                <div class="preloader-line-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-m">M</span>S
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#ui-ux-designs">UI/UX</a></li>
+                <li><a href="#designs">Designs</a></li>
+                <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#hero"><span>01.</span> Home</a>
+            <a href="#about"><span>02.</span> About</a>
+            <a href="#experience"><span>03.</span> Experience</a>
+            <a href="#skills"><span>04.</span> Skills</a>
+            <a href="#services"><span>05.</span> Services</a>
+            <a href="#ui-ux-designs"><span>06.</span> UI/UX</a>
+            <a href="#designs"><span>08.</span> Designs</a>
+            <a href="#contact"><span>09.</span> Contact</a>
+        </div>
+    </div>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <!-- Background Elements -->
+        <div class="hero-bg-grid"></div>
+        <div class="hero-bg-gradient"></div>
+        <div class="floating-shapes" id="floatingShapes"></div>
+
+        <div class="hero-container">
+            <!-- Left: Text Content -->
+            <div class="hero-content">
+                <div class="hero-top-tag fade-in">
+                    <div class="tag-line"></div>
+                    <span>Graphic Designer & UI/UX Designer</span>
+                </div>
+
+                <h1 class="hero-title fade-in">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <span class="hero-name">
+                        <span class="name-line">Mohamed</span>
+                        <span class="name-line highlight-text">Samir</span>
+                    </span>
+                </h1>
+
+                <div class="hero-typed-wrapper fade-in">
+                    <span class="typed-prefix">I'm a </span>
+                    <span class="typed-text" id="typedText"></span>
+                    <span class="typed-cursor">|</span>
+                </div>
+
+                <p class="hero-description fade-in">
+                    Experienced and creative designer with a passion for innovation and problem-solving. 
+                    Skilled in translating client needs into visually appealing and functional designs. 
+                    I bring brands to life through powerful visual communication.
+                </p>
+
+                <div class="hero-stats fade-in">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-target="4">0</span>+
+                        <span class="hero-stat-label">Years Experience</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-target="100">0</span>+
+                        <span class="hero-stat-label">Projects Done</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-target="50">0</span>+
+                        <span class="hero-stat-label">Happy Clients</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons fade-in">
+                    <a href="#contact" class="btn-primary magnetic-btn">
+                        <span>Let's Work Together</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#designs" class="btn-secondary magnetic-btn">
+                        <span>View My Work</span>
+                        <i class="fas fa-play"></i>
+                    </a>
+                </div>
+
+                <div class="hero-location fade-in">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Second Montaza District, Alexandria, Egypt</span>
+                </div>
+            </div>
+
+            <!-- Right: Large Face Image -->
+            <div class="hero-image-section">
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-ring"></div>
+                    <div class="hero-image-ring hero-image-ring-2"></div>
+                    <img src="photo_2026-04-12_18-24-36.jpg" alt="Mohamed Samir - Graphic Designer" class="hero-photo" id="heroPhoto">
+                    
+                    <!-- Floating badges around the image -->
+                    <div class="floating-badge badge-1">
+                        <i class="fas fa-palette"></i>
+                        <span>UI/UX</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fab fa-adobe"></i>
+                        <span>Photoshop</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fas fa-bezier-curve"></i>
+                        <span>Illustrator</span>
+                    </div>
+                    <div class="floating-badge badge-4">
+                        <i class="fab fa-figma"></i>
+                        <span>Figma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Info -->
+        <div class="hero-bottom">
+            <div class="scroll-down fade-in">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            <div class="hero-social fade-in">
+                <a href="mailto:modygame811@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                <a href="https://www.linkedin.com/in/mohamed-samir-4bb518296" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">02</span>
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">The Designer Behind <span class="highlight-text">the Screen</span></h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image-side fade-in">
+                    <div class="about-image-frame cv-icon-frame">
+                        <i class="fas fa-file-pdf cv-icon-large"></i>
+                        <div class="about-image-overlay"></div>
+                    </div>
+                    <div class="about-image-badge">
+                        <span class="badge-number">4+</span>
+                        <span class="badge-text">Years of<br>Experience</span>
+                    </div>
+                </div>
+
+                <div class="about-text-side fade-in">
+                    <p class="about-intro">
+                        For me, design is not just a profession — it's a way of life. Since a young age, I found joy in 
+                        expressing myself through art and design, whether doodling in my sketchbook or creating digital 
+                        illustrations on my computer.
+                    </p>
+                    <p class="about-text">
+                        I pursued my education and honed my skills in graphic design, discovering the power of visual 
+                        communication to evoke emotions, convey messages, and inspire action. I specialize in 
+                        <strong>UI/UX Design</strong>, <strong>Brand Identity</strong>, and <strong>Creative Advertising</strong> 
+                        — transforming ideas into visually compelling and functional designs.
+                    </p>
+                    <p class="about-text">
+                        Currently, I serve as the <strong>CEO and Graphic Designer</strong> of my own company, 
+                        where I lead a talented team in delivering impactful design solutions. My mission is to create 
+                        designs that don't just look beautiful — they solve real problems and drive real results.
+                    </p>
+
+                    <div class="about-info-grid">
+                        <div class="about-info-item">
+                            <span class="info-label">Name</span>
+                            <span class="info-value">Mohamed Samir</span>
+                        </div>
+                        <div class="about-info-item">
+                            <span class="info-label">Email</span>
+                            <span class="info-value">modygame811@gmail.com</span>
+                        </div>
+                        <div class="about-info-item">
+                            <span class="info-label">Phone</span>
+                            <span class="info-value">01522443541</span>
+                        </div>
+                        <div class="about-info-item">
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Alexandria, Egypt</span>
+                        </div>
+                    </div>
+
+                    <a href="Mohamed Samir - CV.pdf" target="_blank" download class="btn-primary magnetic-btn">
+                        <span>Download CV</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE TIMELINE ===== -->
+    <section class="experience" id="experience">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">03</span>
+                <span class="section-tag">Work Experience</span>
+                <h2 class="section-title">My Professional <span class="highlight-text">Journey</span></h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-inner"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-period">
+                                <i class="far fa-calendar"></i>
+                                Nov 2023 — Present
+                            </div>
+                            <div class="timeline-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Alexandria & Cairo
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">CEO & Graphic Designer</h3>
+                        <h4 class="timeline-company">Oppgava</h4>
+                        <p class="timeline-description">
+                            Founder and CEO of the company. Built the brand from the ground up and led a creative team 
+                            to deliver impactful design solutions. Helped the team overcome challenges and deliver 
+                            exceptional results for clients across various industries.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Leadership</span>
+                            <span>Brand Strategy</span>
+                            <span>Creative Direction</span>
+                            <span>Team Management</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-inner"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-period">
+                                <i class="far fa-calendar"></i>
+                                2020 — Present
+                            </div>
+                            <div class="timeline-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Alexandria
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">UI & UX Designer</h3>
+                        <h4 class="timeline-company">Freelance & Contract Work</h4>
+                        <p class="timeline-description">
+                            Worked with a team of programmers as a designer of applications and websites. Created 
+                            user experience designs for private company products in programming phones, applications, 
+                            and websites. Designed intuitive interfaces that enhanced user engagement and satisfaction.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>UI Design</span>
+                            <span>UX Research</span>
+                            <span>Mobile Apps</span>
+                            <span>Web Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot">
+                        <div class="timeline-dot-inner"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div class="timeline-period">
+                                <i class="far fa-calendar"></i>
+                                2019 — 2024
+                            </div>
+                            <div class="timeline-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Alexandria
+                            </div>
+                        </div>
+                        <h3 class="timeline-title">Junior / Advertising Designer</h3>
+                        <h4 class="timeline-company">Akm Media Production</h4>
+                        <p class="timeline-description">
+                            Worked effectively and strongly in the field of advertising design and content management 
+                            for educational academies. Created brand designs for educational platforms such as page 
+                            covers and daily posts for all teachers. Gained great skill in visual communication and brand storytelling.
+                        </p>
+                        <div class="timeline-tags">
+                            <span>Advertising</span>
+                            <span>Social Media</span>
+                            <span>Brand Design</span>
+                            <span>Content Creation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">04</span>
+                <span class="section-tag">Skills & Tools</span>
+                <h2 class="section-title">My <span class="highlight-text">Creative Arsenal</span></h2>
+            </div>
+
+            <div class="skills-tabs fade-in">
+                <button class="skill-tab active" data-tab="design">
+                    <i class="fas fa-palette"></i> Design
+                </button>
+                <button class="skill-tab" data-tab="uiux">
+                    <i class="fas fa-laptop-code"></i> UI/UX
+                </button>
+                <button class="skill-tab" data-tab="tools">
+                    <i class="fas fa-wrench"></i> Tools
+                </button>
+                <button class="skill-tab" data-tab="soft">
+                    <i class="fas fa-brain"></i> Soft Skills
+                </button>
+            </div>
+
+            <!-- Design Skills -->
+            <div class="skills-panel active" id="panel-design">
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h4>Adobe Photoshop</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h4>Adobe Illustrator</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h4>Adobe InDesign</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="80"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                        <h4>Figma</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <h4>Photography</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="75"></div>
+                            </div>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <h4>Video Editing</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="70"></div>
+                            </div>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UI/UX Skills -->
+            <div class="skills-panel" id="panel-uiux">
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Mobile UI Design</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                        <h4>Web UI Design</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="88"></div>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h4>UX Research</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="82"></div>
+                            </div>
+                            <span class="skill-percent">82%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-sitemap"></i>
+                        </div>
+                        <h4>Wireframing</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="92"></div>
+                            </div>
+                            <span class="skill-percent">92%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-object-group"></i>
+                        </div>
+                        <h4>Prototyping</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-universal-access"></i>
+                        </div>
+                        <h4>Accessibility</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="78"></div>
+                            </div>
+                            <span class="skill-percent">78%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Skills -->
+            <div class="skills-panel" id="panel-tools">
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-sketch"></i>
+                        </div>
+                        <h4>Sketch</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h4>Adobe XD</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="82"></div>
+                            </div>
+                            <span class="skill-percent">82%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-photo-film"></i>
+                        </div>
+                        <h4>After Effects</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="75"></div>
+                            </div>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>HTML/CSS</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="78"></div>
+                            </div>
+                            <span class="skill-percent">78%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h4>Canva</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <h4>Print Design</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="88"></div>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skills-panel" id="panel-soft">
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h4>Design Thinking</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h4>Communication</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Team Leadership</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="88"></div>
+                            </div>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Time Management</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="85"></div>
+                            </div>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h4>Problem Solving</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="92"></div>
+                            </div>
+                            <span class="skill-percent">92%</span>
+                        </div>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon-wrapper">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4>Creativity</h4>
+                        <div class="skill-level">
+                            <div class="skill-level-bar">
+                                <div class="skill-level-fill" data-width="97"></div>
+                            </div>
+                            <span class="skill-percent">97%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="services">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">05</span>
+                <span class="section-tag">What I Offer</span>
+                <h2 class="section-title">Services <span class="highlight-text">I Provide</span></h2>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                    <h3>Brand Identity & Logo Design</h3>
+                    <p>Complete brand identity systems — from logo creation to full visual guidelines that make your brand instantly recognizable and memorable.</p>
+                    <ul class="service-features">
+                        <li>Logo Design & Variations</li>
+                        <li>Brand Guidelines Document</li>
+                        <li>Color Palette & Typography</li>
+                        <li>Business Card Design</li>
+                    </ul>
+                    <a href="#contact" class="service-cta magnetic-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <i class="fas fa-share-nodes"></i>
+                    </div>
+                    <h3>Social Media Design</h3>
+                    <p>Scroll-stopping social media content — posts, stories, reels covers, and campaign visuals that drive engagement and build your audience.</p>
+                    <ul class="service-features">
+                        <li>Post & Story Templates</li>
+                        <li>Campaign Visuals</li>
+                        <li>Reels & Video Covers</li>
+                        <li>Content Calendar Design</li>
+                    </ul>
+                    <a href="#contact" class="service-cta magnetic-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Intuitive and beautiful user interfaces for mobile apps and websites. Research-driven design that enhances user experience and satisfaction.</p>
+                    <ul class="service-features">
+                        <li>User Research & Personas</li>
+                        <li>Wireframes & Prototypes</li>
+                        <li>Mobile App Design</li>
+                        <li>Website UI Design</li>
+                    </ul>
+                    <a href="#contact" class="service-cta magnetic-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>YouTube Thumbnails</h3>
+                    <p>High-CTR thumbnails that demand clicks. Cinematic, bold, and optimized to stand out in a sea of content and boost your views.</p>
+                    <ul class="service-features">
+                        <li>Custom Thumbnail Design</li>
+                        <li>Channel Banner & Branding</li>
+                        <li>End Screen Templates</li>
+                        <li>Thumbnail A/B Testing</li>
+                    </ul>
+                    <a href="#contact" class="service-cta magnetic-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Advertising & Posters</h3>
+                    <p>Eye-catching advertising designs and posters for educational academies, events, products, and brands that capture attention instantly.</p>
+                    <ul class="service-features">
+                        <li>Print & Digital Ads</li>
+                        <li>Event Posters</li>
+                        <li>Product Photography Edits</li>
+                        <li>Banner & Flyer Design</li>
+                    </ul>
+                    <a href="#contact" class="service-cta magnetic-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-number">06</div>
+                    <div class="service-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Album Covers & Artwork</h3>
+                    <p>Visually striking album covers and music artwork that capture the essence of your sound and create a lasting visual impression.</p>
+                    <ul class="service-features">
+                        <li>Album & Single Covers</li>
+                        <li>Spotify Canvas Design</li>
+                        <li>Merchandise Design</li>
+                        <li>Artist Branding</li>
+                    </ul>
+                    <a href="#contact" class="service-cta magnetic-btn">
+                        <span>Get Started</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ===== UI/UX 3D CAROUSEL SECTION ===== -->
+    <section class="ui-showcase" id="ui-ux-designs">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">07</span>
+                <span class="section-tag">UI/UX Masterpieces</span>
+                <h2 class="section-title">Interactive <span class="highlight-text">Prototypes</span></h2>
+                <p class="section-subtitle">Swipe through my latest digital experiences crafted for modern brands</p>
+            </div>
+            
+            <div class="swiper ui-showcase-slider fade-in">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/ben-zheng.jpg" alt="UI Design 1">
+                            <div class="ui-glassmorphism">
+                                <h3>Modern Dashboard</h3>
+                                <p>Sleek interface with vibrant analytics</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/climate-action-dashboard--your-guide-to-sustainability.jpg" alt="UI Design 2">
+                            <div class="ui-glassmorphism">
+                                <h3>Climate Action</h3>
+                                <p>Sustainability tracking platform</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/elegant-page-template-astra--saas.jpg" alt="UI Design 3">
+                            <div class="ui-glassmorphism">
+                                <h3>Astra SaaS</h3>
+                                <p>Elegant landing page template</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/saas-launchpad--your-perfect-template.jpg" alt="UI Design 4">
+                            <div class="ui-glassmorphism">
+                                <h3>SaaS Launchpad</h3>
+                                <p>High-conversion perfect template</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/saas-landing-page-design.jpg" alt="UI Design 5">
+                            <div class="ui-glassmorphism">
+                                <h3>Tech SaaS</h3>
+                                <p>Dynamic software landing page</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/download-(1).jpg" alt="UI Design 6">
+                            <div class="ui-glassmorphism">
+                                <h3>Mobile Experience</h3>
+                                <p>Intuitive app interface design</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 7 -->
+                    <div class="swiper-slide ui-slide">
+                        <div class="ui-slide-inner">
+                            <img src="ui-designs/download.jpg" alt="UI Design 7">
+                            <div class="ui-glassmorphism">
+                                <h3>Financial App</h3>
+                                <p>Clean and secure fintech design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+                <!-- Navigation -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DESIGNS GALLERY SECTION ===== -->
+    <section class="designs" id="designs">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">07</span>
+                <span class="section-tag">Creative Works</span>
+                <h2 class="section-title">Design <span class="highlight-text">Gallery</span></h2>
+                <p class="section-subtitle">Explore my latest creative designs across various disciplines</p>
+            </div>
+
+            <!-- Designs Filter -->
+            <div class="designs-filter fade-in">
+                <button class="design-filter-btn active" data-filter="all">All Works</button>
+                <button class="design-filter-btn" data-filter="brand">Brand Identity</button>
+                <button class="design-filter-btn" data-filter="social">Social Media</button>
+                <button class="design-filter-btn" data-filter="advertising">Advertising</button>
+                <button class="design-filter-btn" data-filter="artwork">Artwork</button>
+            </div>
+
+            <!-- Designs Masonry Grid -->
+            <div class="designs-masonry" id="designsMasonry">
+                <!-- Design 1 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-00.jpg" alt="Design Work 1" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(0)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Brand Concept Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 2 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-04.jpg" alt="Design Work 2" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(1)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Social Media Campaign</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 3 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-07.jpg" alt="Design Work 3" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(2)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Advertising Poster</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 4 -->
+                <div class="design-item fade-in" data-category="artwork">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-10.jpg" alt="Design Work 4" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(3)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Artwork</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Creative Artwork</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 5 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-15.jpg" alt="Design Work 5" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(4)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Logo & Branding</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 6 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-25.jpg" alt="Design Work 6" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(5)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Instagram Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 7 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-32.jpg" alt="Design Work 7" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(6)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Marketing Material</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 8 -->
+                <div class="design-item fade-in" data-category="artwork">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-34.jpg" alt="Design Work 8" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(7)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Artwork</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Digital Art</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 9 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-40.jpg" alt="Design Work 9" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(8)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Visual Identity</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 10 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-46.jpg" alt="Design Work 10" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(9)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Social Post Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 11 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-52.jpg" alt="Design Work 11" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(10)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Banner Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 12 -->
+                <div class="design-item fade-in" data-category="artwork">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-05-59.jpg" alt="Design Work 12" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(11)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Artwork</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Creative Concept</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 13 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-04.jpg" alt="Design Work 13" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(12)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Brand Guidelines</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 14 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-09.jpg" alt="Design Work 14" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(13)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Story Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 15 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-13.jpg" alt="Design Work 15" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(14)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Poster Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 16 -->
+                <div class="design-item fade-in" data-category="artwork">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-15.jpg" alt="Design Work 16" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(15)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Artwork</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Graphic Art</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 17 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-17.jpg" alt="Design Work 17" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(16)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Corporate Identity</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 18 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-18.jpg" alt="Design Work 18" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(17)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Facebook Cover</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 19 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-20.jpg" alt="Design Work 19" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(18)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Ad Campaign</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 20 -->
+                <div class="design-item fade-in" data-category="artwork">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-22.jpg" alt="Design Work 20" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(19)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Artwork</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Illustration Art</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 21 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-23.jpg" alt="Design Work 21" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(20)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Brand Package</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 22 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-06-45.jpg" alt="Design Work 22" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(21)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Content Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 23 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-07-04.jpg" alt="Design Work 23" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(22)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Promotional Design</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 24 -->
+                <div class="design-item fade-in" data-category="artwork">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-07-16.jpg" alt="Design Work 24" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(23)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Artwork</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Art Concept</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 25 -->
+                <div class="design-item fade-in" data-category="brand">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-07-43.jpg" alt="Design Work 25" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(24)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Brand Identity</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Brand Strategy</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 26 -->
+                <div class="design-item fade-in" data-category="social">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-07-48.jpg" alt="Design Work 26" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(25)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Social Media</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Media Kit</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design 27 -->
+                <div class="design-item fade-in" data-category="advertising">
+                    <div class="design-card">
+                        <div class="design-image">
+                            <img src="designs/photo-2026-04-17-00-08-07.jpg" alt="Design Work 27" loading="lazy">
+                            <div class="design-overlay">
+                                <div class="design-overlay-content">
+                                    <button class="design-view-btn" onclick="openDesignLightbox(26)">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                    <span class="design-category-tag">Advertising</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="design-info">
+                            <h4>Final Masterpiece</h4>
+                            <span class="design-date">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Lightbox Modal -->
+    <div class="design-lightbox" id="designLightbox">
+        <div class="design-lightbox-content">
+            <button class="design-lightbox-close" onclick="closeDesignLightbox()">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="design-lightbox-nav design-lightbox-prev" onclick="navigateLightbox(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="design-lightbox-nav design-lightbox-next" onclick="navigateLightbox(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="design-lightbox-image">
+                <img id="lightboxImage" src="" alt="Design Preview">
+            </div>
+            <div class="design-lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+                <span id="lightboxCategory"></span>
+            </div>
+        </div>
+        <div class="design-lightbox-overlay" onclick="closeDesignLightbox()"></div>
+    </div>
+
+    <!-- ===== EDUCATION & COURSES ===== -->
+    <section class="education" id="education">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">08</span>
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">Academic <span class="highlight-text">Background</span></h2>
+            </div>
+
+            <div class="education-grid">
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-year">2020</span>
+                        <h3>Mohamed Ramadan Public Secondary School</h3>
+                        <p>Graduated with strong academic performance.</p>
+                    </div>
+                </div>
+
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-year">2024 — Continuing</span>
+                        <h3>Faculty of Social Work — Helwan University</h3>
+                        <p>Pursuing higher education while building a creative career.</p>
+                    </div>
+                </div>
+
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-year">Oct 2022</span>
+                        <h3>Udemy Platform — UI/UX Design Certificate</h3>
+                        <p>Comprehensive UI/UX design course covering modern design principles and tools.</p>
+                    </div>
+                </div>
+
+                <div class="education-card fade-in">
+                    <div class="education-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="education-content">
+                        <span class="education-year">May 2019</span>
+                        <h3>Udemy Platform — Photoshop Certificate</h3>
+                        <p>Advanced Photoshop techniques for professional graphic design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <span class="section-number">08</span>
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">Let's <span class="highlight-text">Work Together</span></h2>
+                <p class="section-subtitle">Have a project in mind? Let's create something extraordinary together.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <div class="contact-card">
+                        <div class="contact-card-icon email-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-card-info">
+                            <h4>Email Me</h4>
+                            <a href="mailto:modygame811@gmail.com">modygame811@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon phone-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-card-info">
+                            <h4>Call Me</h4>
+                            <a href="tel:+201522443541">+20 152 244 3541</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon whatsapp-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-card-info">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/201522443541" target="_blank">Chat on WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-card-icon location-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-card-info">
+                            <h4>Location</h4>
+                            <span>Second Montaza District, Alexandria, Egypt</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://www.behance.net/" target="_blank" class="social-icon" aria-label="Behance">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mohamed-samir-4bb518296" target="_blank" class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/" target="_blank" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://dribbble.com/" target="_blank" class="social-icon" aria-label="Dribbble">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper fade-in">
+                    <form class="contact-form" id="contactForm" action="https://formsubmit.co/modyjob500@gmail.com" method="POST">
+                        <!-- FormSubmit Configuration -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_subject" value="New Portfolio Message!">
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                                <span class="form-focus-line"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Your Email" required>
+                                <span class="form-focus-line"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" placeholder="Subject">
+                            <span class="form-focus-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                            <span class="form-focus-line"></span>
+                        </div>
+                        <button type="submit" class="btn-primary magnetic-btn form-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-m">M</span>S
+                </a>
+                <p class="footer-desc">
+                    Graphic Designer & UI/UX Designer based in Alexandria, Egypt. 
+                    Crafting impactful and functional designs that bring brands to life.
+                </p>
+            </div>
+            <div class="footer-middle">
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#services">Services</a>
+                    <a href="#ui-ux-designs">UI/UX</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#services">Brand Identity</a>
+                    <a href="#services">Social Media</a>
+                    <a href="#services">UI/UX Design</a>
+                    <a href="#services">YouTube Thumbnails</a>
+                    <a href="#services">Advertising</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="mailto:modygame811@gmail.com">modygame811@gmail.com</a>
+                    <a href="tel:+201522443541">+20 152 244 3541</a>
+                    <a href="https://wa.me/201522443541" target="_blank">WhatsApp</a>
+                    <span>Alexandria, Egypt</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 <strong>Mohamed Samir</strong>. All rights reserved.</p>
+                <p class="footer-quote">"Design is not just what it looks like. Design is how it works."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
